@@ -1,0 +1,16 @@
+# macOS 系统文件
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建中间产物（无需提交）
+Mac版/venv/
+Mac版/build/
+Mac版/.pyinstaller_cache/
+Mac版/dmg_build/
+Mac版/dist/
