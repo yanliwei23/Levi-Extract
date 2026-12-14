@@ -21,8 +21,8 @@
 
 | 平台 | 安装包 | 说明 |
 |------|--------|------|
-| 🪟 Windows | [`Levi Extract.exe`](https://github.com/yanliwei23/Levi-Extract/releases/latest/download/Levi%20Extract.exe) | 单文件绿色版，双击即用，无需安装 |
-| 🍎 macOS | [`Levi Extract-1.1.0-macOS-arm64.dmg`](https://github.com/yanliwei23/Levi-Extract/releases/latest/download/Levi%20Extract-1.1.0-macOS-arm64.dmg) | 挂载后把 App 拖入「应用程序」即可 |
+| 🪟 Windows | [`Levi Extract.exe`](https://github.com/yanliwei23/Levi-Extract/releases/latest/download/Levi.Extract.exe) | 单文件绿色版，双击即用，无需安装 |
+| 🍎 macOS | [`Levi Extract-1.1.0-macOS-arm64.dmg`](https://github.com/yanliwei23/Levi-Extract/releases/latest/download/Levi.Extract-1.1.0-macOS-arm64.dmg) | 挂载后把 App 拖入「应用程序」即可 |
 
 > 全部历史版本与安装包请在 [Releases](https://github.com/yanliwei23/Levi-Extract/releases) 页面下载。
 
